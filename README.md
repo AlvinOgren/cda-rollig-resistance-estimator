@@ -1,0 +1,1 @@
+# cda-rollig-resistance-estimator
